@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.wrapper {
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+  height: 100vh;
+}
+
+.section {
+  height: 100vh;
+  scroll-snap-align: start;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, #1d1d1d, #2b2b2b);
+  color: white;
+  padding: 20px;
+}
+
+.fade {
+  font-size: 2.5rem;
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.final {
+  background: radial-gradient(circle, #ff4d6d, #1d1d1d);
+  flex-direction: column;
+}
+
+.reveal-btn {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  background: #ff4d6d;
+  color: white;
+  transition: 0.3s;
+}
+
+.reveal-btn:hover {
+  transform: scale(1.1);
+}
+
+.proposal-box h1 {
+  margin-bottom: 30px;
+  font-size: 2.2rem;
+}
+
+.btns {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.yes {
+  background: #ff4d6d;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  cursor: pointer;
+}
+
+.no {
+  background: gray;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  color: white;
+}
+
+.accepted {
+  font-size: 2.5rem;
+  animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff;
+  }
+  to {
+    text-shadow: 0 0 25px #ff4d6d;
+  }
+}
